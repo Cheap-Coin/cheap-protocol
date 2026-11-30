@@ -1,5 +1,8 @@
 # Implementation status
 
+> Historical reference for the retired relaunch. The [current protocol scope](../README.md) governs the CHEAP launchpad.
+
+
 Checked 2026-08-23.
 
 ## Implemented in source

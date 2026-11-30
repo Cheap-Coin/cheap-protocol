@@ -1,5 +1,8 @@
 # Community campaign model
 
+> Historical reference for the retired relaunch. The [current protocol scope](../README.md) governs the CHEAP launchpad.
+
+
 Community campaigns spend from the 25% Squads treasury only after an explicit
 multisig approval. The analytics system does not choose recipients.
 

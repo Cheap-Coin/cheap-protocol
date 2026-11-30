@@ -1,5 +1,8 @@
 # Canonical liquidity
 
+> Historical reference for the retired relaunch. The [current protocol scope](../README.md) governs the CHEAP launchpad.
+
+
 CheapCoin supports only the Pump-created CHEAP/wrapped-SOL PumpSwap pool after
 graduation. Users deposit both assets in the current reserve ratio, receive the
 pool's LP token, earn the pool's LP trading-fee share, and may later withdraw.

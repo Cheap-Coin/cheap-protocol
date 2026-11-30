@@ -93,7 +93,7 @@ function validateCommand(args) {
     if (verifySignedTag) verifyTag(entry);
     process.stdout.write(`${entry.path}: ${entry.manifest.lifecycle.state} ${entry.artifactSha256}${verifySignedTag ? " (tag verified)" : ""}\n`);
   }
-  if (entries.length === 0) process.stdout.write("No launch manifests published; application remains PRELAUNCH.\n");
+  if (entries.length === 0) process.stdout.write("No historical Pump launch manifests published.\n");
 }
 
 function formatCommand(args) {

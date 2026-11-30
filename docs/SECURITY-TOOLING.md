@@ -1,5 +1,8 @@
 # Security tooling and evidence
 
+> Historical reference for the retired relaunch. The [current protocol scope](../README.md) governs the CHEAP launchpad.
+
+
 Run and retain machine-readable output where supported:
 
 ```bash

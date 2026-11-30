@@ -1,5 +1,8 @@
 # Owner checklist
 
+> Historical reference for the retired relaunch. The [current protocol scope](../README.md) governs the CHEAP launchpad.
+
+
 ## Application prelaunch acceptance
 
 - [ ] The private showcase is visibly labelled `Preview` on desktop and mobile;

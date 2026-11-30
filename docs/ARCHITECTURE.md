@@ -1,5 +1,8 @@
 # Architecture
 
+> Historical reference for the retired relaunch. The [current protocol scope](../README.md) governs the CHEAP launchpad.
+
+
 ```text
 Pump.fun launch -> CHEAP/SOL bonding curve -> canonical PumpSwap pool
         |                         |                    |
