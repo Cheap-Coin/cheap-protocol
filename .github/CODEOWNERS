@@ -1,10 +1,6 @@
 # Initial sole maintainer. Add an independent reviewer before mainnet.
 * @Neros0
 
-/programs/ @Neros0
-/Cargo.toml @Neros0
-/Cargo.lock @Neros0
-/Anchor.toml @Neros0
 /packages/protocol/ @Neros0
 /.github/ @Neros0
 /deployments/ @Neros0

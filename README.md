@@ -8,4 +8,6 @@ Publish the Solana cluster, original quote mint and token program, DBC program a
 
 ## Historical code
 
-The lock program, Pump launch manifests, fee-sharing rehearsal, campaign math, EVM artifacts and their validators belong to previous designs. Their commands and fixture addresses have no launchpad activation role. The checked-in components remain independently reproducible. Use `pnpm check` for the historical TypeScript and manifest checks. See [security reporting](SECURITY.md) and the [previous protocol baseline](https://github.com/Cheap-Coin/protocol/tree/cc4d58d1a0bd26835b6f82abb5738ad10a7c0009).
+The retired `cheap-lock` program is preserved with its Rust source, tests, dependency lockfile, and build workflow at commit `cc4d58d1`. To inspect or reproduce it in a separate checkout, run `git worktree add --detach ../cheap-lock-history cc4d58d1a0bd26835b6f82abb5738ad10a7c0009`. [Archived lock program](https://github.com/Cheap-Coin/protocol/tree/cc4d58d1a0bd26835b6f82abb5738ad10a7c0009/programs/cheap-lock)
+
+The historical TypeScript client, Pump manifests, and campaign calculations remain available for verifying earlier records. Run `pnpm check` to validate them. [Verification instructions](docs/SECURITY-TOOLING.md) · [Security reporting](SECURITY.md)
