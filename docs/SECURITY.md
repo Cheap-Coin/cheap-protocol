@@ -1,5 +1,8 @@
 # Security model
 
+> Historical reference for the retired relaunch. The [current protocol scope](../README.md) governs the CHEAP launchpad.
+
+
 ## cheap-lock invariants
 
 - The configuration permanently fixes one CHEAP mint and legacy SPL Token program.

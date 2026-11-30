@@ -1,5 +1,8 @@
 # Primary-source verification register
 
+> Historical reference for the retired relaunch. The [current protocol scope](../README.md) governs the CHEAP launchpad.
+
+
 Production operators must re-check these primary sources immediately before any
 transaction because program IDs, SDKs, instructions, and policy can change:
 

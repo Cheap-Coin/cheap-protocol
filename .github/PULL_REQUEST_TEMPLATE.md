@@ -5,10 +5,10 @@ Describe the user-visible or protocol behavior and why it is needed.
 ## Verification
 
 - [ ] Relevant unit and integration tests pass.
-- [ ] Contract changes include fuzz/invariant regression coverage.
+- [ ] Changes to published configuration or economics identify the affected pools and link to the finalized on-chain evidence.
 - [ ] New dependency is necessary, exactly locked, and security-reviewed.
 - [ ] Wallet signatures/transactions and failure states are understandable.
-- [ ] Value-moving change has an independent reviewer and Safe simulation.
+- [ ] Any value-moving change includes independent review and simulation with the intended Solana wallet.
 
 ## Documentation and disclosure
 

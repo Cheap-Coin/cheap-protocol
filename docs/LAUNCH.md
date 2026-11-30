@@ -1,5 +1,8 @@
 # Pump launch runbook
 
+> Historical reference for the retired relaunch. The [current protocol scope](../README.md) governs the CHEAP launchpad.
+
+
 This runbook does not authorize or automate a launch. The owner performs launch and
 signing actions after independent review.
 

@@ -1,5 +1,8 @@
 # Solana deployment manifests
 
+> Historical reference for the retired relaunch. The [current protocol scope](../README.md) governs the CHEAP launchpad.
+
+
 No launched manifest is published yet. In that state `pnpm deployments:validate`
 prints that the application remains `PRELAUNCH`.
 
